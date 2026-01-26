@@ -1,0 +1,25 @@
+{
+  "widget": {
+    "name": "widget.name",
+    "short_description": "widget.short_description",
+    "description": "widget.description",
+    "version": "1.0.0",
+    "interface_version": 2,
+    "init_once": false,
+    "locale": ["ru"],
+    "installation": false,
+    "support": {
+      "link": "https://example.com",
+      "email": "support@example.com"
+    }
+  },
+  "locations": ["llist-1", "lcard-1"],
+  "i18n": ["ru"],
+  "tour": {
+    "is_tour": true,
+    "tour_images": {
+      "ru": ["/images/logo_min.png"]
+    },
+    "tour_description": "widget.tour_description"
+  }
+}
