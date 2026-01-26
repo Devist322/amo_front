@@ -1,0 +1,8 @@
+{
+  "widget_code": "frontend_only_widget",
+  "name": "my-widget",
+  "type": "sidebar",
+  "version": "1.0",
+  "icon": "https://example.com/icon.png",
+  "settings": []
+}
